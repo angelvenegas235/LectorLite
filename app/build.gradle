@@ -1,0 +1,53 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.lectorlite.app'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId "com.lectorlite.app"
+        minSdk 15          // Android 4.0.3
+        targetSdk 34       // Subelo a 35/36 cuando quieras publicar en Google Play
+        versionCode 1
+        versionName "1.0"
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled true
+            shrinkResources true
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+    }
+
+    // Un APK por arquitectura: el motor PDF (libpdfium) pesa mucho por ABI.
+    // Cada APK queda en ~5-7 MB en lugar de ~16 MB del universal.
+    splits {
+        abi {
+            enable true
+            reset()
+            include 'armeabi-v7a', 'arm64-v8a', 'x86', 'x86_64'
+            universalApk true
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+
+    lint {
+        abortOnError false
+        checkReleaseBuilds false
+    }
+}
+
+dependencies {
+    // Motor PDF (PDFium). Compatible con API 11+.
+    implementation 'com.github.barteksc:android-pdf-viewer:2.8.2'
+    // PdfiumCore se usa directamente para generar las caratulas de los PDF.
+    implementation 'com.github.barteksc:pdfium-android:1.9.0'
+    // EPUB: sin dependencias. El lector es propio (ZipFile + XmlPullParser + WebView).
+}

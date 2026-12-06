@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Icono hecho solo con formas XML: funciona desde API 1 sin PNG ni vectores -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="#D9541E" />
+            <corners android:radius="10dp" />
+        </shape>
+    </item>
+    <item
+        android:bottom="10dp"
+        android:left="13dp"
+        android:right="13dp"
+        android:top="10dp">
+        <shape android:shape="rectangle">
+            <solid android:color="#FFFFFF" />
+            <corners android:radius="2dp" />
+        </shape>
+    </item>
+    <item
+        android:bottom="10dp"
+        android:left="13dp"
+        android:right="30dp"
+        android:top="10dp">
+        <shape android:shape="rectangle">
+            <solid android:color="#F3C9B6" />
+        </shape>
+    </item>
+</layer-list>

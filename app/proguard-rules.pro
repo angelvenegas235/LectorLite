@@ -1,0 +1,4 @@
+-keep class com.shockwave.pdfium.** { *; }
+-keep class com.github.barteksc.pdfviewer.** { *; }
+-dontwarn com.github.barteksc.**
+-dontwarn com.shockwave.**

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Lector Lite</string>
+    <string name="library_title">Mi biblioteca</string>
+    <string name="theme_btn">Tema</string>
+    <string name="empty_library">Tu biblioteca está vacía\nToca + para agregar archivos PDF o EPUB</string>
+    <string name="add_books">Agregar libros</string>
+    <string name="no_file_manager">No hay ninguna app para elegir archivos</string>
+    <string name="import_failed">No se pudieron importar %1$d archivo(s)</string>
+    <string name="remove_title">Quitar libro</string>
+    <string name="remove_msg">¿Quitar «%1$s» de la biblioteca? Se borrará la copia interna.</string>
+    <string name="remove">Quitar</string>
+    <string name="cancel">Cancelar</string>
+    <string name="open_failed">No se pudo abrir el libro</string>
+    <string name="toc">Índice</string>
+    <string name="goto_page">Ir a pág.</string>
+    <string name="go">Ir</string>
+    <string name="page_hint">Página (1-%1$d)</string>
+    <string name="page_of">%1$d / %2$d</string>
+    <string name="chapter_info">Cap. %1$d/%2$d · %3$d%%</string>
+    <string name="end_of_book">Has llegado al final del libro</string>
+    <string name="font_size">Texto al %1$d%%</string>
+    <string name="theme_light">Tema claro</string>
+    <string name="theme_sepia">Tema cálido</string>
+    <string name="theme_dark">Tema oscuro</string>
+    <string name="back_glyph">&#8249;</string>
+    <string name="next_glyph">&#8250;</string>
+    <string name="font_minus">A&#8722;</string>
+    <string name="font_plus">A+</string>
+    <string name="loading_chapter_error">No se pudo leer este capítulo.</string>
+</resources>

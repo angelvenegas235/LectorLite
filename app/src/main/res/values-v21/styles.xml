@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- API 21+: Material nativo del sistema (tampoco requiere librerias) -->
+    <style name="AppTheme" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:colorAccent">@color/accent</item>
+    </style>
+
+    <style name="ReaderTheme" parent="android:Theme.Material.Light.NoActionBar.Fullscreen">
+        <item name="android:colorAccent">@color/accent</item>
+    </style>
+
+    <style name="CardFrame">
+        <item name="android:background">@drawable/bg_card</item>
+        <item name="android:padding">1dp</item>
+        <item name="android:elevation">3dp</item>
+    </style>
+
+    <style name="Fab">
+        <item name="android:gravity">center</item>
+        <item name="android:textColor">#FFFFFF</item>
+        <item name="android:textSize">32sp</item>
+        <item name="android:includeFontPadding">false</item>
+        <item name="android:elevation">6dp</item>
+    </style>
+</resources>
