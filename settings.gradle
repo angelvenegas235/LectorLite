@@ -1,0 +1,23 @@
+pluginManagement {
+    repositories {
+        google()
+        mavenCentral()
+        gradlePluginPortal()
+    }
+}
+
+dependencyResolutionManagement {
+    repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
+    repositories {
+        google()
+        mavenCentral()
+        // AndroidPdfViewer 2.8.2 y pdfium-android 1.9.0 se publicaron en JCenter
+        // (hoy es un espejo de solo lectura). Si en tu entorno ya no resuelve,
+        // consulta la seccion "Si JCenter falla" del README.
+        jcenter()
+        maven { url 'https://jitpack.io' }
+    }
+}
+
+rootProject.name = "LectorLite"
+include ':app'
